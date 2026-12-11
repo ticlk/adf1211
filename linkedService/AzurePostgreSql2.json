@@ -16,7 +16,7 @@
 			"database": "db",
 			"sslMode": 2,
 			"username": "pbitest09",
-			"password": "@linkedService().tokenPassword",
+			"password": "tokenPassword",
 			"authenticationType": "Basic"
 		},
 		"connectVia": {
