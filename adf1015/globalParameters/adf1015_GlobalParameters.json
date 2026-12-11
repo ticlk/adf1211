@@ -1,1 +1,6 @@
-{}
+{
+	"azure_storage_account_key": {
+		"type": "string",
+		"value": "aserq39248fapw3954sakf"
+	}
+}

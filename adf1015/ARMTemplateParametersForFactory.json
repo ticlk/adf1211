@@ -26,15 +26,6 @@
 		"AzureKeyVault1_properties_typeProperties_baseUrl": {
 			"value": "https://kv1203.vault.azure.cn/"
 		},
-		"AzurePostgreSql2_properties_typeProperties_server": {
-			"value": "pg1129replica02.postgres.database.chinacloudapi.cn"
-		},
-		"AzurePostgreSql2_properties_typeProperties_database": {
-			"value": "db"
-		},
-		"AzurePostgreSql2_properties_typeProperties_username": {
-			"value": "pbitest09"
-		},
 		"AzurePostgreSql3_properties_typeProperties_server": {
 			"value": "pg1129replica02.postgres.database.chinacloudapi.cn"
 		},
@@ -95,6 +86,15 @@
 			"value": "db"
 		},
 		"AzurePostgreSql1_properties_typeProperties_username": {
+			"value": "pbitest09"
+		},
+		"AzurePostgreSql2_properties_typeProperties_server": {
+			"value": "pg1129replica02.postgres.database.chinacloudapi.cn"
+		},
+		"AzurePostgreSql2_properties_typeProperties_database": {
+			"value": "db"
+		},
+		"AzurePostgreSql2_properties_typeProperties_username": {
 			"value": "pbitest09"
 		}
 	}

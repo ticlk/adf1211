@@ -35,18 +35,6 @@
 			"type": "string",
 			"defaultValue": "https://kv1203.vault.azure.cn/"
 		},
-		"AzurePostgreSql2_properties_typeProperties_server": {
-			"type": "string",
-			"defaultValue": "pg1129replica02.postgres.database.chinacloudapi.cn"
-		},
-		"AzurePostgreSql2_properties_typeProperties_database": {
-			"type": "string",
-			"defaultValue": "db"
-		},
-		"AzurePostgreSql2_properties_typeProperties_username": {
-			"type": "string",
-			"defaultValue": "pbitest09"
-		},
 		"AzurePostgreSql3_properties_typeProperties_server": {
 			"type": "string",
 			"defaultValue": "pg1129replica02.postgres.database.chinacloudapi.cn"
@@ -129,6 +117,18 @@
 			"type": "string",
 			"defaultValue": "pbitest09"
 		},
+		"AzurePostgreSql2_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "pg1129replica02.postgres.database.chinacloudapi.cn"
+		},
+		"AzurePostgreSql2_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "db"
+		},
+		"AzurePostgreSql2_properties_typeProperties_username": {
+			"type": "string",
+			"defaultValue": "pbitest09"
+		},
 		"containerUri": {
 			"type": "string",
 			"metadata": "URI to storage account containing linked ARM templates"
@@ -185,15 +185,6 @@
 					},
 					"dfs1130_properties_typeProperties_servicePrincipalId": {
 						"value": "[parameters('dfs1130_properties_typeProperties_servicePrincipalId')]"
-					},
-					"AzurePostgreSql2_properties_typeProperties_server": {
-						"value": "[parameters('AzurePostgreSql2_properties_typeProperties_server')]"
-					},
-					"AzurePostgreSql2_properties_typeProperties_database": {
-						"value": "[parameters('AzurePostgreSql2_properties_typeProperties_database')]"
-					},
-					"AzurePostgreSql2_properties_typeProperties_username": {
-						"value": "[parameters('AzurePostgreSql2_properties_typeProperties_username')]"
 					},
 					"AzurePostgreSql3_properties_typeProperties_server": {
 						"value": "[parameters('AzurePostgreSql3_properties_typeProperties_server')]"
@@ -263,6 +254,15 @@
 				"parameters": {
 					"factoryName": {
 						"value": "[parameters('factoryName')]"
+					},
+					"AzurePostgreSql2_properties_typeProperties_server": {
+						"value": "[parameters('AzurePostgreSql2_properties_typeProperties_server')]"
+					},
+					"AzurePostgreSql2_properties_typeProperties_database": {
+						"value": "[parameters('AzurePostgreSql2_properties_typeProperties_database')]"
+					},
+					"AzurePostgreSql2_properties_typeProperties_username": {
+						"value": "[parameters('AzurePostgreSql2_properties_typeProperties_username')]"
 					}
 				}
 			},
