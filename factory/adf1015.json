@@ -1,0 +1,22 @@
+{
+	"name": "adf1015",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": true
+		}
+	},
+	"location": "chinaeast2",
+	"identity": {
+		"type": "SystemAssigned,UserAssigned",
+		"principalId": "a019e111-54d5-4210-80fe-60be85101453",
+		"tenantId": "b388b808-0ec9-4a09-a414-a7cbbd8b7e9b",
+		"userAssignedIdentities": {
+			"/subscriptions/1f2ffc2d-4f6a-4fea-b142-31ae337d6aad/resourcegroups/rg1108/providers/Microsoft.ManagedIdentity/userAssignedIdentities/umi0716": {
+				"clientId": "e1f8cd4a-c0e6-4f63-883e-40d778cace13",
+				"principalId": "7f5c464a-431c-4c33-a96d-97631c82b312"
+			}
+		}
+	}
+}

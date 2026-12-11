@@ -1,0 +1,19 @@
+{
+	"name": "Binary1",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "dfs1130",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "Binary",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileName": "test1130.txt",
+				"fileSystem": "adftest1130"
+			}
+		}
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

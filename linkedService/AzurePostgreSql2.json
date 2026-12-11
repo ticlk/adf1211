@@ -1,0 +1,27 @@
+{
+	"name": "AzurePostgreSql2",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"parameters": {
+			"tokenPassword": {
+				"type": "String"
+			}
+		},
+		"annotations": [],
+		"type": "AzurePostgreSql",
+		"version": "2.0",
+		"typeProperties": {
+			"server": "pg1129replica02.postgres.database.chinacloudapi.cn",
+			"port": "5432",
+			"database": "db",
+			"sslMode": 2,
+			"username": "pbitest09",
+			"password": "@linkedService().tokenPassword",
+			"authenticationType": "Basic"
+		},
+		"connectVia": {
+			"referenceName": "integrationRuntime2",
+			"type": "IntegrationRuntimeReference"
+		}
+	}
+}

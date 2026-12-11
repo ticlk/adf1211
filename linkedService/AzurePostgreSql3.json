@@ -1,0 +1,25 @@
+{
+	"name": "AzurePostgreSql3",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "AzurePostgreSql",
+		"version": "2.0",
+		"typeProperties": {
+			"server": "pg1129replica02.postgres.database.chinacloudapi.cn",
+			"port": "5432",
+			"database": "db",
+			"sslMode": 3,
+			"username": "pbitest09",
+			"authenticationType": "ServicePrincipal",
+			"tenant": "b388b808-0ec9-4a09-a414-a7cbbd8b7e9b",
+			"servicePrincipalId": "08715978-21cf-4596-b843-302dee41e8fd",
+			"servicePrincipalCredentialType": "ServicePrincipalKey",
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiIyYWY5OTgyOS1jNDc5LTQyMGItYmI1Zi05YzJmODI4ZTA0ZTEiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+		},
+		"connectVia": {
+			"referenceName": "integrationRuntime2",
+			"type": "IntegrationRuntimeReference"
+		}
+	}
+}
