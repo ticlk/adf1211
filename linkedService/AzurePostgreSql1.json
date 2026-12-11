@@ -2,6 +2,11 @@
 	"name": "AzurePostgreSql1",
 	"type": "Microsoft.DataFactory/factories/linkedservices",
 	"properties": {
+		"parameters": {
+			"tokenPassword": {
+				"type": "String"
+			}
+		},
 		"annotations": [],
 		"type": "PostgreSqlV2",
 		"version": "2.0",
