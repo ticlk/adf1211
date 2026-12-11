@@ -15,7 +15,7 @@
 			"port": 5432,
 			"database": "db",
 			"username": "pbitest09",
-			"password": "@linkedService().tokenPassword",
+			"password": "passworsrawoeriu",
 			"authenticationType": "Basic"
 		},
 		"connectVia": {
