@@ -1,0 +1,107 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adf1015"
+		},
+		"AzureBlobStorage1_connectionString": {
+			"value": ""
+		},
+		"AzureDatabricks1_accessToken": {
+			"value": ""
+		},
+		"AzurePostgreSql3_servicePrincipalKey": {
+			"value": ""
+		},
+		"AzureSqlDatabase1_password": {
+			"value": ""
+		},
+		"AzureSqlMI1_password": {
+			"value": ""
+		},
+		"dfs1130_servicePrincipalCredential": {
+			"value": ""
+		},
+		"AzureKeyVault1_properties_typeProperties_baseUrl": {
+			"value": "https://kv1203.vault.azure.cn/"
+		},
+		"AzurePostgreSql2_properties_typeProperties_server": {
+			"value": "pg1129replica02.postgres.database.chinacloudapi.cn"
+		},
+		"AzurePostgreSql2_properties_typeProperties_database": {
+			"value": "db"
+		},
+		"AzurePostgreSql2_properties_typeProperties_username": {
+			"value": "pbitest09"
+		},
+		"AzurePostgreSql3_properties_typeProperties_server": {
+			"value": "pg1129replica02.postgres.database.chinacloudapi.cn"
+		},
+		"AzurePostgreSql3_properties_typeProperties_database": {
+			"value": "db"
+		},
+		"AzurePostgreSql3_properties_typeProperties_username": {
+			"value": "pbitest09"
+		},
+		"AzurePostgreSql3_properties_typeProperties_tenant": {
+			"value": "b388b808-0ec9-4a09-a414-a7cbbd8b7e9b"
+		},
+		"AzurePostgreSql3_properties_typeProperties_servicePrincipalId": {
+			"value": "08715978-21cf-4596-b843-302dee41e8fd"
+		},
+		"AzureSqlDatabase1_properties_typeProperties_server": {
+			"value": "sql0730.database.chinacloudapi.cn"
+		},
+		"AzureSqlDatabase1_properties_typeProperties_database": {
+			"value": "db"
+		},
+		"AzureSqlDatabase1_properties_typeProperties_userName": {
+			"value": "lihong"
+		},
+		"AzureSqlMI1_properties_typeProperties_server": {
+			"value": "userdb3.public.be26f54c986d.database.chinacloudapi.cn,3342"
+		},
+		"AzureSqlMI1_properties_typeProperties_database": {
+			"value": "testdb"
+		},
+		"AzureSqlMI1_properties_typeProperties_userName": {
+			"value": "admin123"
+		},
+		"dfs1130_properties_typeProperties_url": {
+			"value": "https://storage1123.dfs.core.chinacloudapi.cn/"
+		},
+		"dfs1130_properties_typeProperties_tenant": {
+			"value": "b388b808-0ec9-4a09-a414-a7cbbd8b7e9b"
+		},
+		"dfs1130_properties_typeProperties_servicePrincipalId": {
+			"value": "08715978-21cf-4596-b843-302dee41e8fd"
+		},
+		"AzureBlobStorage269_properties_privateLinkResourceId": {
+			"value": "/subscriptions/1f2ffc2d-4f6a-4fea-b142-31ae337d6aad/resourceGroups/rg1108/providers/Microsoft.Storage/storageAccounts/storage0331"
+		},
+		"AzureBlobStorage269_properties_groupId": {
+			"value": "blob"
+		},
+		"AzureBlobStorage269_properties_fqdns": {
+			"value": [
+				"storage0331.blob.core.chinacloudapi.cn"
+			]
+		},
+		"AzurePostgreSql1_properties_typeProperties_server": {
+			"value": "pg1021.postgres.database.chinacloudapi.cn"
+		},
+		"AzurePostgreSql1_properties_typeProperties_database": {
+			"value": "db"
+		},
+		"AzurePostgreSql1_properties_typeProperties_username": {
+			"value": "pbitest09"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
