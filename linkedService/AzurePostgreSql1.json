@@ -9,12 +9,9 @@
 			"server": "pg1021.postgres.database.chinacloudapi.cn",
 			"port": 5432,
 			"database": "db",
-			"sslMode": 3,
-			"authenticationType": "ServicePrincipal",
-			"credential": {
-				"referenceName": "credential1",
-				"type": "CredentialReference"
-			}
+			"username": "pbitest09",
+			"password": "@linkedService().tokenPassword",
+			"authenticationType": "Basic"
 		},
 		"connectVia": {
 			"referenceName": "integrationRuntime2",
