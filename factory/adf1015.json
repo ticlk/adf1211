@@ -1,6 +1,12 @@
 {
 	"name": "adf1015",
 	"properties": {
+		"globalParameters": {
+			"azure_storage_account_key": {
+				"type": "string",
+				"value": "aserq39248fapw3954sakf"
+			}
+		},
 		"trustModeClaimForMi": {
 			"value": "Disabled",
 			"editable": true,
