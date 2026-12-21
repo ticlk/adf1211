@@ -11,6 +11,10 @@
 			"type": "secureString",
 			"metadata": "Secure string for 'accessToken' of 'AzureDatabricks1'"
 		},
+		"AzurePostgreSql4_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'AzurePostgreSql4'"
+		},
 		"AzureSqlDatabase1221_password": {
 			"type": "secureString",
 			"metadata": "Secure string for 'password' of 'AzureSqlDatabase1221'"
@@ -32,13 +36,21 @@
 			"type": "secureString",
 			"metadata": "Secure string for 'connectionString' of 'AzureBlobStorage1'"
 		},
-		"AzurePostgreSql3_servicePrincipalKey": {
-			"type": "secureString",
-			"metadata": "Secure string for 'servicePrincipalKey' of 'AzurePostgreSql3'"
-		},
 		"AzureKeyVault1_properties_typeProperties_baseUrl": {
 			"type": "string",
 			"defaultValue": "https://kv1203.vault.azure.cn/"
+		},
+		"AzurePostgreSql4_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "pg1129.postgres.database.chinacloudapi.cn"
+		},
+		"AzurePostgreSql4_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "db"
+		},
+		"AzurePostgreSql4_properties_typeProperties_username": {
+			"type": "string",
+			"defaultValue": "lihong"
 		},
 		"AzureSqlDatabase1221_properties_typeProperties_server": {
 			"type": "string",
@@ -79,38 +91,6 @@
 		"AzurePostgreSql1_properties_typeProperties_username": {
 			"type": "string",
 			"defaultValue": "pbitest09"
-		},
-		"AzurePostgreSql2_properties_typeProperties_server": {
-			"type": "string",
-			"defaultValue": "pg1129replica02.postgres.database.chinacloudapi.cn"
-		},
-		"AzurePostgreSql2_properties_typeProperties_database": {
-			"type": "string",
-			"defaultValue": "db"
-		},
-		"AzurePostgreSql2_properties_typeProperties_username": {
-			"type": "string",
-			"defaultValue": "pbitest09"
-		},
-		"AzurePostgreSql3_properties_typeProperties_server": {
-			"type": "string",
-			"defaultValue": "pg1129replica02.postgres.database.chinacloudapi.cn"
-		},
-		"AzurePostgreSql3_properties_typeProperties_database": {
-			"type": "string",
-			"defaultValue": "db"
-		},
-		"AzurePostgreSql3_properties_typeProperties_username": {
-			"type": "string",
-			"defaultValue": "pbitest09"
-		},
-		"AzurePostgreSql3_properties_typeProperties_tenant": {
-			"type": "string",
-			"defaultValue": "b388b808-0ec9-4a09-a414-a7cbbd8b7e9b"
-		},
-		"AzurePostgreSql3_properties_typeProperties_servicePrincipalId": {
-			"type": "string",
-			"defaultValue": "08715978-21cf-4596-b843-302dee41e8fd"
 		}
 	},
 	"variables": {
@@ -143,6 +123,29 @@
 				"type": "AzureKeyVault",
 				"typeProperties": {
 					"baseUrl": "[parameters('AzureKeyVault1_properties_typeProperties_baseUrl')]"
+				}
+			},
+			"dependsOn": []
+		},
+		{
+			"name": "[concat(parameters('factoryName'), '/AzurePostgreSql4')]",
+			"type": "Microsoft.DataFactory/factories/linkedServices",
+			"apiVersion": "2018-06-01",
+			"properties": {
+				"annotations": [],
+				"type": "AzurePostgreSql",
+				"version": "2.0",
+				"typeProperties": {
+					"server": "[parameters('AzurePostgreSql4_properties_typeProperties_server')]",
+					"port": "5432",
+					"database": "[parameters('AzurePostgreSql4_properties_typeProperties_database')]",
+					"sslMode": 2,
+					"username": "[parameters('AzurePostgreSql4_properties_typeProperties_username')]",
+					"password": {
+						"type": "SecureString",
+						"value": "[parameters('AzurePostgreSql4_password')]"
+					},
+					"authenticationType": "Basic"
 				}
 			},
 			"dependsOn": []
@@ -299,6 +302,46 @@
 			]
 		},
 		{
+			"name": "[concat(parameters('factoryName'), '/AzurePostgreSqlTable3')]",
+			"type": "Microsoft.DataFactory/factories/datasets",
+			"apiVersion": "2018-06-01",
+			"properties": {
+				"linkedServiceName": {
+					"referenceName": "AzurePostgreSql4",
+					"type": "LinkedServiceReference"
+				},
+				"annotations": [],
+				"type": "AzurePostgreSqlTable",
+				"schema": [
+					{
+						"name": "vid",
+						"type": "integer",
+						"precision": 0,
+						"scale": 0
+					},
+					{
+						"name": "fnum",
+						"type": "character varying",
+						"precision": 0,
+						"scale": 0
+					},
+					{
+						"name": "fname",
+						"type": "character varying",
+						"precision": 0,
+						"scale": 0
+					}
+				],
+				"typeProperties": {
+					"schema": "public",
+					"table": "t_data"
+				}
+			},
+			"dependsOn": [
+				"[concat(variables('factoryId'), '/linkedServices/AzurePostgreSql4')]"
+			]
+		},
+		{
 			"name": "[concat(parameters('factoryName'), '/AzureSqlTable1')]",
 			"type": "Microsoft.DataFactory/factories/datasets",
 			"apiVersion": "2018-06-01",
@@ -376,7 +419,7 @@
 				"type": "CosmosDbMongoDbApiCollection",
 				"schema": [],
 				"typeProperties": {
-					"collection": "coll"
+					"collection": "coll1220"
 				}
 			},
 			"dependsOn": [
@@ -518,69 +561,6 @@
 					"authenticationType": "Basic"
 				},
 				"version": "2.0",
-				"connectVia": {
-					"referenceName": "integrationRuntime2",
-					"type": "IntegrationRuntimeReference"
-				}
-			},
-			"dependsOn": [
-				"[concat(variables('factoryId'), '/integrationRuntimes/integrationRuntime2')]"
-			]
-		},
-		{
-			"name": "[concat(parameters('factoryName'), '/AzurePostgreSql2')]",
-			"type": "Microsoft.DataFactory/factories/linkedServices",
-			"apiVersion": "2018-06-01",
-			"properties": {
-				"parameters": {
-					"tokenPassword": {
-						"type": "String"
-					}
-				},
-				"annotations": [],
-				"type": "AzurePostgreSql",
-				"version": "2.0",
-				"typeProperties": {
-					"server": "[parameters('AzurePostgreSql2_properties_typeProperties_server')]",
-					"port": "5432",
-					"database": "[parameters('AzurePostgreSql2_properties_typeProperties_database')]",
-					"sslMode": 2,
-					"username": "[parameters('AzurePostgreSql2_properties_typeProperties_username')]",
-					"password": "tokenPassword",
-					"authenticationType": "Basic"
-				},
-				"connectVia": {
-					"referenceName": "integrationRuntime2",
-					"type": "IntegrationRuntimeReference"
-				}
-			},
-			"dependsOn": [
-				"[concat(variables('factoryId'), '/integrationRuntimes/integrationRuntime2')]"
-			]
-		},
-		{
-			"name": "[concat(parameters('factoryName'), '/AzurePostgreSql3')]",
-			"type": "Microsoft.DataFactory/factories/linkedServices",
-			"apiVersion": "2018-06-01",
-			"properties": {
-				"annotations": [],
-				"type": "AzurePostgreSql",
-				"version": "2.0",
-				"typeProperties": {
-					"server": "[parameters('AzurePostgreSql3_properties_typeProperties_server')]",
-					"port": "5432",
-					"database": "[parameters('AzurePostgreSql3_properties_typeProperties_database')]",
-					"sslMode": 3,
-					"username": "[parameters('AzurePostgreSql3_properties_typeProperties_username')]",
-					"authenticationType": "ServicePrincipal",
-					"tenant": "[parameters('AzurePostgreSql3_properties_typeProperties_tenant')]",
-					"servicePrincipalId": "[parameters('AzurePostgreSql3_properties_typeProperties_servicePrincipalId')]",
-					"servicePrincipalCredentialType": "ServicePrincipalKey",
-					"servicePrincipalKey": {
-						"type": "SecureString",
-						"value": "[parameters('AzurePostgreSql3_servicePrincipalKey')]"
-					}
-				},
 				"connectVia": {
 					"referenceName": "integrationRuntime2",
 					"type": "IntegrationRuntimeReference"

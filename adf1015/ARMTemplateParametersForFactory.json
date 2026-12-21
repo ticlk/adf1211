@@ -14,6 +14,9 @@
 		"AzurePostgreSql3_servicePrincipalKey": {
 			"value": ""
 		},
+		"AzurePostgreSql4_password": {
+			"value": ""
+		},
 		"AzureSqlDatabase1_password": {
 			"value": ""
 		},
@@ -67,6 +70,15 @@
 		},
 		"AzurePostgreSql3_properties_typeProperties_servicePrincipalId": {
 			"value": "08715978-21cf-4596-b843-302dee41e8fd"
+		},
+		"AzurePostgreSql4_properties_typeProperties_server": {
+			"value": "pg1129.postgres.database.chinacloudapi.cn"
+		},
+		"AzurePostgreSql4_properties_typeProperties_database": {
+			"value": "db"
+		},
+		"AzurePostgreSql4_properties_typeProperties_username": {
+			"value": "lihong"
 		},
 		"AzureSqlDatabase1_properties_typeProperties_server": {
 			"value": "sql0730.database.chinacloudapi.cn"
