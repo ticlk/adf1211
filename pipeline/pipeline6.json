@@ -21,13 +21,9 @@
 						"partitionOption": "None"
 					},
 					"sink": {
-						"type": "JsonSink",
-						"storeSettings": {
-							"type": "AzureBlobStorageWriteSettings"
-						},
-						"formatSettings": {
-							"type": "JsonWriteSettings"
-						}
+						"type": "CosmosDbMongoDbApiSink",
+						"writeBatchTimeout": "00:30:00",
+						"writeBehavior": "upsert"
 					},
 					"enableStaging": false,
 					"dataIntegrationUnits": 32,
@@ -36,17 +32,17 @@
 						"mappings": [
 							{
 								"source": {
-									"name": "fname",
-									"type": "String"
+									"name": "id",
+									"type": "Int32"
 								},
 								"sink": {
-									"path": "$['_id']['fname']"
+									"path": "$['_id']['id']"
 								}
 							},
 							{
 								"source": {
-									"name": "id",
-									"type": "Int32"
+									"name": "fname",
+									"type": "String"
 								},
 								"sink": {
 									"path": "$['id']"
@@ -81,7 +77,7 @@
 				],
 				"outputs": [
 					{
-						"referenceName": "Json1",
+						"referenceName": "CosmosDbMongoDbCollection1",
 						"type": "DatasetReference"
 					}
 				]
