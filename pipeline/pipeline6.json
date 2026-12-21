@@ -32,20 +32,11 @@
 						"mappings": [
 							{
 								"source": {
-									"name": "fnum",
-									"type": "Decimal"
-								},
-								"sink": {
-									"path": "$['fnum']"
-								}
-							},
-							{
-								"source": {
 									"name": "id",
 									"type": "Int32"
 								},
 								"sink": {
-									"path": "$['id']"
+									"path": "$['_id']['$oid']"
 								}
 							},
 							{
@@ -54,7 +45,7 @@
 									"type": "String"
 								},
 								"sink": {
-									"path": "$['fname']"
+									"path": "$['_id']['fname']"
 								}
 							},
 							{
@@ -64,6 +55,15 @@
 								},
 								"sink": {
 									"path": "$['vid']"
+								}
+							},
+							{
+								"source": {
+									"name": "fnum",
+									"type": "Decimal"
+								},
+								"sink": {
+									"path": "$['fnum']"
 								}
 							}
 						]
