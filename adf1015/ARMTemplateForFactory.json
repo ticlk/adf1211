@@ -557,48 +557,7 @@
 								"writeBehavior": "insert"
 							},
 							"enableStaging": false,
-							"dataIntegrationUnits": 32,
-							"translator": {
-								"type": "TabularTranslator",
-								"mappings": [
-									{
-										"source": {
-											"name": "id",
-											"type": "Int32"
-										},
-										"sink": {
-											"path": "$['_id']['$oid']"
-										}
-									},
-									{
-										"source": {
-											"name": "fname",
-											"type": "String"
-										},
-										"sink": {
-											"path": "$['_id']['fname']"
-										}
-									},
-									{
-										"source": {
-											"name": "vid",
-											"type": "Int32"
-										},
-										"sink": {
-											"path": "$['vid']"
-										}
-									},
-									{
-										"source": {
-											"name": "fnum",
-											"type": "Decimal"
-										},
-										"sink": {
-											"path": "$['fnum']"
-										}
-									}
-								]
-							}
+							"dataIntegrationUnits": 32
 						},
 						"inputs": [
 							{
