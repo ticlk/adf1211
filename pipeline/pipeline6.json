@@ -36,7 +36,16 @@
 									"type": "Int32"
 								},
 								"sink": {
-									"path": "$['id']"
+									"path": "$['_id']['$oid']"
+								}
+							},
+							{
+								"source": {
+									"name": "fname",
+									"type": "String"
+								},
+								"sink": {
+									"path": "$['_id']['fname']"
 								}
 							},
 							{
@@ -55,15 +64,6 @@
 								},
 								"sink": {
 									"path": "$['fnum']"
-								}
-							},
-							{
-								"source": {
-									"name": "fname",
-									"type": "String"
-								},
-								"sink": {
-									"path": "$['fname']"
 								}
 							}
 						]
