@@ -26,6 +26,7 @@
 						"writeBehavior": "insert"
 					},
 					"enableStaging": false,
+					"dataIntegrationUnits": 32,
 					"translator": {
 						"type": "TabularTranslator",
 						"mappings": [
