@@ -263,20 +263,20 @@
 								"mappings": [
 									{
 										"source": {
+											"name": "id",
+											"type": "Int32"
+										},
+										"sink": {
+											"path": "$['_id']['$oid']"
+										}
+									},
+									{
+										"source": {
 											"name": "fname",
 											"type": "String"
 										},
 										"sink": {
 											"path": "$['_id']['fname']"
-										}
-									},
-									{
-										"source": {
-											"name": "id",
-											"type": "Int32"
-										},
-										"sink": {
-											"path": "$['id']"
 										}
 									},
 									{
