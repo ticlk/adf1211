@@ -45,7 +45,7 @@
 									"type": "String"
 								},
 								"sink": {
-									"path": "$['id']"
+									"path": "$['fname']"
 								}
 							},
 							{
