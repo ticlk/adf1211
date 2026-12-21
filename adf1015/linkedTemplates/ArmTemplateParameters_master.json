@@ -17,14 +17,41 @@
 		"AzureSqlDatabase1_password": {
 			"value": ""
 		},
+		"AzureSqlDatabase1221_password": {
+			"value": ""
+		},
 		"AzureSqlMI1_password": {
 			"value": ""
+		},
+		"MongoDb1221_connectionString": {
+			"value": ""
+		},
+		"MongoDb1221_account": {
+			"value": "mongo1216"
 		},
 		"dfs1130_servicePrincipalCredential": {
 			"value": ""
 		},
 		"AzureKeyVault1_properties_typeProperties_baseUrl": {
 			"value": "https://kv1203.vault.azure.cn/"
+		},
+		"AzurePostgreSql1_properties_typeProperties_server": {
+			"value": "pg1021.postgres.database.chinacloudapi.cn"
+		},
+		"AzurePostgreSql1_properties_typeProperties_database": {
+			"value": "db"
+		},
+		"AzurePostgreSql1_properties_typeProperties_username": {
+			"value": "pbitest09"
+		},
+		"AzurePostgreSql2_properties_typeProperties_server": {
+			"value": "pg1129replica02.postgres.database.chinacloudapi.cn"
+		},
+		"AzurePostgreSql2_properties_typeProperties_database": {
+			"value": "db"
+		},
+		"AzurePostgreSql2_properties_typeProperties_username": {
+			"value": "pbitest09"
 		},
 		"AzurePostgreSql3_properties_typeProperties_server": {
 			"value": "pg1129replica02.postgres.database.chinacloudapi.cn"
@@ -50,6 +77,15 @@
 		"AzureSqlDatabase1_properties_typeProperties_userName": {
 			"value": "lihong"
 		},
+		"AzureSqlDatabase1221_properties_typeProperties_server": {
+			"value": "sql0730.database.chinacloudapi.cn"
+		},
+		"AzureSqlDatabase1221_properties_typeProperties_database": {
+			"value": "db"
+		},
+		"AzureSqlDatabase1221_properties_typeProperties_userName": {
+			"value": "lihong"
+		},
 		"AzureSqlMI1_properties_typeProperties_server": {
 			"value": "userdb3.public.be26f54c986d.database.chinacloudapi.cn,3342"
 		},
@@ -58,6 +94,9 @@
 		},
 		"AzureSqlMI1_properties_typeProperties_userName": {
 			"value": "admin123"
+		},
+		"MongoDb1221_properties_typeProperties_database": {
+			"value": "db"
 		},
 		"dfs1130_properties_typeProperties_url": {
 			"value": "https://storage1123.dfs.core.chinacloudapi.cn/"
@@ -78,24 +117,6 @@
 			"value": [
 				"storage0331.blob.core.chinacloudapi.cn"
 			]
-		},
-		"AzurePostgreSql1_properties_typeProperties_server": {
-			"value": "pg1021.postgres.database.chinacloudapi.cn"
-		},
-		"AzurePostgreSql1_properties_typeProperties_database": {
-			"value": "db"
-		},
-		"AzurePostgreSql1_properties_typeProperties_username": {
-			"value": "pbitest09"
-		},
-		"AzurePostgreSql2_properties_typeProperties_server": {
-			"value": "pg1129replica02.postgres.database.chinacloudapi.cn"
-		},
-		"AzurePostgreSql2_properties_typeProperties_database": {
-			"value": "db"
-		},
-		"AzurePostgreSql2_properties_typeProperties_username": {
-			"value": "pbitest09"
 		},
 		"containerUri": {
 			"value": ""

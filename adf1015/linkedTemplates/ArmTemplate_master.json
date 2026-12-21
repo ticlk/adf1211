@@ -23,9 +23,22 @@
 			"type": "secureString",
 			"metadata": "Secure string for 'password' of 'AzureSqlDatabase1'"
 		},
+		"AzureSqlDatabase1221_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'AzureSqlDatabase1221'"
+		},
 		"AzureSqlMI1_password": {
 			"type": "secureString",
 			"metadata": "Secure string for 'password' of 'AzureSqlMI1'"
+		},
+		"MongoDb1221_connectionString": {
+			"type": "secureString",
+			"metadata": "Secure string for 'connectionString' of 'MongoDb1221'"
+		},
+		"MongoDb1221_account": {
+			"type": "secureString",
+			"metadata": "Secure string for 'account' of 'MongoDb1221'",
+			"defaultValue": "mongo1216"
 		},
 		"dfs1130_servicePrincipalCredential": {
 			"type": "secureString",
@@ -34,6 +47,30 @@
 		"AzureKeyVault1_properties_typeProperties_baseUrl": {
 			"type": "string",
 			"defaultValue": "https://kv1203.vault.azure.cn/"
+		},
+		"AzurePostgreSql1_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "pg1021.postgres.database.chinacloudapi.cn"
+		},
+		"AzurePostgreSql1_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "db"
+		},
+		"AzurePostgreSql1_properties_typeProperties_username": {
+			"type": "string",
+			"defaultValue": "pbitest09"
+		},
+		"AzurePostgreSql2_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "pg1129replica02.postgres.database.chinacloudapi.cn"
+		},
+		"AzurePostgreSql2_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "db"
+		},
+		"AzurePostgreSql2_properties_typeProperties_username": {
+			"type": "string",
+			"defaultValue": "pbitest09"
 		},
 		"AzurePostgreSql3_properties_typeProperties_server": {
 			"type": "string",
@@ -67,6 +104,18 @@
 			"type": "string",
 			"defaultValue": "lihong"
 		},
+		"AzureSqlDatabase1221_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "sql0730.database.chinacloudapi.cn"
+		},
+		"AzureSqlDatabase1221_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "db"
+		},
+		"AzureSqlDatabase1221_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "lihong"
+		},
 		"AzureSqlMI1_properties_typeProperties_server": {
 			"type": "string",
 			"defaultValue": "userdb3.public.be26f54c986d.database.chinacloudapi.cn,3342"
@@ -78,6 +127,10 @@
 		"AzureSqlMI1_properties_typeProperties_userName": {
 			"type": "string",
 			"defaultValue": "admin123"
+		},
+		"MongoDb1221_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "db"
 		},
 		"dfs1130_properties_typeProperties_url": {
 			"type": "string",
@@ -104,30 +157,6 @@
 			"defaultValue": [
 				"storage0331.blob.core.chinacloudapi.cn"
 			]
-		},
-		"AzurePostgreSql1_properties_typeProperties_server": {
-			"type": "string",
-			"defaultValue": "pg1021.postgres.database.chinacloudapi.cn"
-		},
-		"AzurePostgreSql1_properties_typeProperties_database": {
-			"type": "string",
-			"defaultValue": "db"
-		},
-		"AzurePostgreSql1_properties_typeProperties_username": {
-			"type": "string",
-			"defaultValue": "pbitest09"
-		},
-		"AzurePostgreSql2_properties_typeProperties_server": {
-			"type": "string",
-			"defaultValue": "pg1129replica02.postgres.database.chinacloudapi.cn"
-		},
-		"AzurePostgreSql2_properties_typeProperties_database": {
-			"type": "string",
-			"defaultValue": "db"
-		},
-		"AzurePostgreSql2_properties_typeProperties_username": {
-			"type": "string",
-			"defaultValue": "pbitest09"
 		},
 		"containerUri": {
 			"type": "string",
@@ -159,6 +188,15 @@
 					"AzureDatabricks1_accessToken": {
 						"value": "[parameters('AzureDatabricks1_accessToken')]"
 					},
+					"AzureSqlDatabase1221_password": {
+						"value": "[parameters('AzureSqlDatabase1221_password')]"
+					},
+					"MongoDb1221_connectionString": {
+						"value": "[parameters('MongoDb1221_connectionString')]"
+					},
+					"MongoDb1221_account": {
+						"value": "[parameters('MongoDb1221_account')]"
+					},
 					"dfs1130_servicePrincipalCredential": {
 						"value": "[parameters('dfs1130_servicePrincipalCredential')]"
 					},
@@ -168,14 +206,20 @@
 					"AzurePostgreSql3_servicePrincipalKey": {
 						"value": "[parameters('AzurePostgreSql3_servicePrincipalKey')]"
 					},
-					"AzureSqlDatabase1_password": {
-						"value": "[parameters('AzureSqlDatabase1_password')]"
-					},
-					"AzureSqlMI1_password": {
-						"value": "[parameters('AzureSqlMI1_password')]"
-					},
 					"AzureKeyVault1_properties_typeProperties_baseUrl": {
 						"value": "[parameters('AzureKeyVault1_properties_typeProperties_baseUrl')]"
+					},
+					"AzureSqlDatabase1221_properties_typeProperties_server": {
+						"value": "[parameters('AzureSqlDatabase1221_properties_typeProperties_server')]"
+					},
+					"AzureSqlDatabase1221_properties_typeProperties_database": {
+						"value": "[parameters('AzureSqlDatabase1221_properties_typeProperties_database')]"
+					},
+					"AzureSqlDatabase1221_properties_typeProperties_userName": {
+						"value": "[parameters('AzureSqlDatabase1221_properties_typeProperties_userName')]"
+					},
+					"MongoDb1221_properties_typeProperties_database": {
+						"value": "[parameters('MongoDb1221_properties_typeProperties_database')]"
 					},
 					"dfs1130_properties_typeProperties_url": {
 						"value": "[parameters('dfs1130_properties_typeProperties_url')]"
@@ -185,6 +229,24 @@
 					},
 					"dfs1130_properties_typeProperties_servicePrincipalId": {
 						"value": "[parameters('dfs1130_properties_typeProperties_servicePrincipalId')]"
+					},
+					"AzurePostgreSql1_properties_typeProperties_server": {
+						"value": "[parameters('AzurePostgreSql1_properties_typeProperties_server')]"
+					},
+					"AzurePostgreSql1_properties_typeProperties_database": {
+						"value": "[parameters('AzurePostgreSql1_properties_typeProperties_database')]"
+					},
+					"AzurePostgreSql1_properties_typeProperties_username": {
+						"value": "[parameters('AzurePostgreSql1_properties_typeProperties_username')]"
+					},
+					"AzurePostgreSql2_properties_typeProperties_server": {
+						"value": "[parameters('AzurePostgreSql2_properties_typeProperties_server')]"
+					},
+					"AzurePostgreSql2_properties_typeProperties_database": {
+						"value": "[parameters('AzurePostgreSql2_properties_typeProperties_database')]"
+					},
+					"AzurePostgreSql2_properties_typeProperties_username": {
+						"value": "[parameters('AzurePostgreSql2_properties_typeProperties_username')]"
 					},
 					"AzurePostgreSql3_properties_typeProperties_server": {
 						"value": "[parameters('AzurePostgreSql3_properties_typeProperties_server')]"
@@ -200,6 +262,30 @@
 					},
 					"AzurePostgreSql3_properties_typeProperties_servicePrincipalId": {
 						"value": "[parameters('AzurePostgreSql3_properties_typeProperties_servicePrincipalId')]"
+					}
+				}
+			},
+			"dependsOn": []
+		},
+		{
+			"name": "adf1015_ArmTemplate_1",
+			"type": "Microsoft.Resources/deployments",
+			"apiVersion": "2024-03-01",
+			"properties": {
+				"mode": "incremental",
+				"templateLink": {
+					"uri": "[concat(parameters('containerUri'), '/ArmTemplate_1.json', parameters('containerSasToken'))]",
+					"contentVersion": "1.0.0.0"
+				},
+				"parameters": {
+					"factoryName": {
+						"value": "[parameters('factoryName')]"
+					},
+					"AzureSqlDatabase1_password": {
+						"value": "[parameters('AzureSqlDatabase1_password')]"
+					},
+					"AzureSqlMI1_password": {
+						"value": "[parameters('AzureSqlMI1_password')]"
 					},
 					"AzureSqlDatabase1_properties_typeProperties_server": {
 						"value": "[parameters('AzureSqlDatabase1_properties_typeProperties_server')]"
@@ -227,42 +313,6 @@
 					},
 					"AzureBlobStorage269_properties_fqdns": {
 						"value": "[parameters('AzureBlobStorage269_properties_fqdns')]"
-					},
-					"AzurePostgreSql1_properties_typeProperties_server": {
-						"value": "[parameters('AzurePostgreSql1_properties_typeProperties_server')]"
-					},
-					"AzurePostgreSql1_properties_typeProperties_database": {
-						"value": "[parameters('AzurePostgreSql1_properties_typeProperties_database')]"
-					},
-					"AzurePostgreSql1_properties_typeProperties_username": {
-						"value": "[parameters('AzurePostgreSql1_properties_typeProperties_username')]"
-					}
-				}
-			},
-			"dependsOn": []
-		},
-		{
-			"name": "adf1015_ArmTemplate_1",
-			"type": "Microsoft.Resources/deployments",
-			"apiVersion": "2024-03-01",
-			"properties": {
-				"mode": "incremental",
-				"templateLink": {
-					"uri": "[concat(parameters('containerUri'), '/ArmTemplate_1.json', parameters('containerSasToken'))]",
-					"contentVersion": "1.0.0.0"
-				},
-				"parameters": {
-					"factoryName": {
-						"value": "[parameters('factoryName')]"
-					},
-					"AzurePostgreSql2_properties_typeProperties_server": {
-						"value": "[parameters('AzurePostgreSql2_properties_typeProperties_server')]"
-					},
-					"AzurePostgreSql2_properties_typeProperties_database": {
-						"value": "[parameters('AzurePostgreSql2_properties_typeProperties_database')]"
-					},
-					"AzurePostgreSql2_properties_typeProperties_username": {
-						"value": "[parameters('AzurePostgreSql2_properties_typeProperties_username')]"
 					}
 				}
 			},
