@@ -32,6 +32,15 @@
 						"mappings": [
 							{
 								"source": {
+									"path": "$['_id']"
+								},
+								"sink": {
+									"name": "sid",
+									"type": "String"
+								}
+							},
+							{
+								"source": {
 									"path": "$['fname']"
 								},
 								"sink": {
