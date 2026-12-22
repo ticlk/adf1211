@@ -572,10 +572,35 @@
 								"writeMethod": "CopyCommand"
 							},
 							"enableStaging": false,
+							"enableSkipIncompatibleRow": true,
+							"validateDataConsistency": true,
+							"logSettings": {
+								"enableCopyActivityLog": true,
+								"copyActivityLogSettings": {
+									"logLevel": "Warning",
+									"enableReliableLogging": false
+								},
+								"logLocationSettings": {
+									"linkedServiceName": {
+										"referenceName": "AzureBlobStorage1",
+										"type": "LinkedServiceReference"
+									},
+									"path": "adftest1130"
+								}
+							},
 							"dataIntegrationUnits": 32,
 							"translator": {
 								"type": "TabularTranslator",
 								"mappings": [
+									{
+										"source": {
+											"path": "$['_id']"
+										},
+										"sink": {
+											"name": "sid",
+											"type": "String"
+										}
+									},
 									{
 										"source": {
 											"path": "$['fname']"
@@ -629,7 +654,8 @@
 			},
 			"dependsOn": [
 				"[concat(variables('factoryId'), '/datasets/CosmosDbMongoDbCollection1')]",
-				"[concat(variables('factoryId'), '/datasets/AzurePostgreSqlTable3')]"
+				"[concat(variables('factoryId'), '/datasets/AzurePostgreSqlTable3')]",
+				"[concat(variables('factoryId'), '/linkedServices/AzureBlobStorage1')]"
 			]
 		},
 		{
@@ -865,7 +891,7 @@
 				"type": "CosmosDbMongoDbApiCollection",
 				"schema": [],
 				"typeProperties": {
-					"collection": "coll1220"
+					"collection": "coll"
 				}
 			},
 			"dependsOn": [

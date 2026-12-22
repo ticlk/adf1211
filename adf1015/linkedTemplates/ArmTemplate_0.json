@@ -419,7 +419,7 @@
 				"type": "CosmosDbMongoDbApiCollection",
 				"schema": [],
 				"typeProperties": {
-					"collection": "coll1220"
+					"collection": "coll"
 				}
 			},
 			"dependsOn": [
